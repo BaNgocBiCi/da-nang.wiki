@@ -1,0 +1,5 @@
+## LỰA CHỌN ĐỒNG PHỤC NGÂN HÀNG
+Ngoài những bộ đồ tây công sở,mảng [đồng phục ngân hàng](https://www.bici.vn/c/dong-phuc-ngan-hang/) cần có những chiếc áo thun đồng phục tiện lợi trong các hoạt động, event nội bộ hay sự kiện ngoài, hay là đồng phục cho cộng tác viên, mỗi sự kiện thường sẽ có một đồng phục riêng, vậy nên chọn loại nào?
+Tùy vào mục đích muốn sử dụng mà các bạn có thể lựa chọn, tuy nhiên tối ưu nhất có lẽ là áo thun có cổ bẻ, vừa tiện lợi, thoáng mát, dễ dàng trong di chuyển, mà chi phí còn không đắt như đồ tây, rất thích hợp làm số lượng lớn cho các chương trình.
+## LÀM ĐỒNG PHỤC NGÂN HÀNG TẠI BICI
+BICI là đơn vị làm đồng phục ngân hàng hàng đầu Đà Nẵng, với nhiều năm trong nghề, BiCi tự tin mang đến cho khách hàng những sản phẩm tốt nhất, đẹp nhất, tuyệt vời nhất mà giá cả phải chăng, liên hệ ngay để nhận được giải đáp
