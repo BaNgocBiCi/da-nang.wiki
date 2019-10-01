@@ -1,0 +1,4 @@
+## Đồng phục cafe là gì?
+Đồng phục cafe là đồng phục của các tiệm cafe, mang đến giá trị nhận diện thương hiệu cho quán, tạo nên những văn hóa nhân viên, phong cách mà quán theo đuổi, quán âu hay quán ta mang mỗi phong cách khác nhau thì đồng phục cũng phải theo đó tạo nên chất riêng cho quán.
+## Mẫu đồng phục cafe đẹp
+Hiện nay có rất nhiều mẫu cafe đẹp, như những thương hiệu lớn như the coffee house, Highland coffee,... thì đồng phục của họ mix rất nhiều món từ mũ, tạp dề..., còn nếu bạn là quán cafe nhỏ, cafe cốc hãy xem thử những mẫu áo thun đồng phục mà một số tiệm đã làm nhé, xem tại đây: https://www.bici.vn/c/dong-phuc-quan-cafe/
