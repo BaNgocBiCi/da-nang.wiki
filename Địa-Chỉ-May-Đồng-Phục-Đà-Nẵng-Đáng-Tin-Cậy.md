@@ -15,8 +15,6 @@ Với nhiều giá trị mang lại cho người sử dụng, áo đồng phục
 
 ✔ Bởi một địa chỉ may áo đồng phục chính là yếu tố quan trọng quyết định đến chất lượng sản phẩm của bạn về sau. Như vậy, sẽ thật khó để lựa chọn cơ sở uy tín trong hàng trăm cái tên trong ngành đồng phục nói chung và thị trường Đà Nẵng nói riêng. 
 
-    ➥ Nếu bạn đang cần tìm một xưởng in đồng phục Đà Nẵng uy tín và giá gốc, hãy đến với [Đồng Phục BiCi](https://www.bici.vn/).
-
 ✔ BiCi là công ty chuyên cung cấp các dịch vụ:
 
 * Làm áo lớp giá rẻ,
